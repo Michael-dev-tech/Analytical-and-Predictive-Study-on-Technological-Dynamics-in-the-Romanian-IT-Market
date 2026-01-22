@@ -1,0 +1,37 @@
+Tehnologie,Frecventa,Categorie
+python,20,Limbaje
+sql,12,Limbaje
+aws,10,Cloud & DevOps
+git,9,Cloud & DevOps
+azure,9,Cloud & DevOps
+java,8,Limbaje
+postgresql,8,Baze de Date
+javascript,8,Limbaje
+docker,7,Cloud & DevOps
+react,7,Frameworks
+linux,7,Cloud & DevOps
+spring,6,Frameworks
+typescript,6,Limbaje
+kubernetes,6,Cloud & DevOps
+redis,6,Baze de Date
+mysql,5,Baze de Date
+c#,5,Limbaje
+.net,5,Frameworks
+terraform,5,Cloud & DevOps
+bash,5,Cloud & DevOps
+oracle,4,Baze de Date
+php,4,Limbaje
+laravel,4,Frameworks
+angular,4,Frameworks
+c++,4,Limbaje
+jenkins,3,Cloud & DevOps
+vue,3,Frameworks
+gitlab,3,Cloud & DevOps
+css,2,Limbaje
+kotlin,1,Limbaje
+html,1,Limbaje
+gcp,1,Cloud & DevOps
+django,1,Frameworks
+flask,1,Frameworks
+google cloud,1,Cloud & DevOps
+go,1,Limbaje
