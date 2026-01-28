@@ -4,6 +4,10 @@
 ![Selenium](https://img.shields.io/badge/Selenium-Web%20Scraping-green)
 ![Data Science](https://img.shields.io/badge/Data%20Science-Analytics-orange)
 
+ResearchGate: https://www.researchgate.net/publication/399987524_Analytical_and_Predictive_Study_on_Technological_Dynamics_in_the_Romanian_IT_Market
+
+
+
 ## 📖 Overview
 
 This project is a comprehensive **Data Science & Web Scraping** solution designed to analyze the current state of the Romanian IT labor market. By automatically harvesting job data from major recruitment platforms (eJobs.ro), the tool identifies the most in-demand technologies (Hard Skills) and uses **Machine Learning (Linear Regression)** to forecast demand trends for the upcoming 12 months.
